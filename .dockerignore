@@ -1,0 +1,8 @@
+.git
+.github
+.mvn
+target
+*.md
+.env
+.env.*
+!.env.example
